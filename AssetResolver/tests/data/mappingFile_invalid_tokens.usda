@@ -1,0 +1,6 @@
+#usda 1.0
+(
+    customLayerData = {
+        string[] adsk_ar_token_mapping_pairs = ["version", "v002", "extra"]
+    }
+)

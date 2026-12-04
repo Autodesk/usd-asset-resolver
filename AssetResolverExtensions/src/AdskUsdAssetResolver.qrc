@@ -1,0 +1,166 @@
+<RCC>
+  <qresource prefix="/AdskUsdAssetResolver">
+    <file alias="add.png">icons/dark/add_100.png</file>
+    <file alias="add_150.png">icons/dark/add_150.png</file>
+    <file alias="add_200.png">icons/dark/add_200.png</file>
+    <file>icons/dark/add_100.png</file>
+    <file>icons/dark/add_150.png</file>
+    <file>icons/dark/add_200.png</file>
+    <file>icons/light/add_100.png</file>
+    <file>icons/light/add_150.png</file>
+    <file>icons/light/add_200.png</file>
+    <file alias="addFolder.png">icons/dark/addFolder_100.png</file>
+    <file alias="addFolder_150.png">icons/dark/addFolder_150.png</file>
+    <file alias="addFolder_200.png">icons/dark/addFolder_200.png</file>
+    <file>icons/dark/addFolder_100.png</file>
+    <file>icons/dark/addFolder_150.png</file>
+    <file>icons/dark/addFolder_200.png</file>
+    <file>icons/light/addFolder_100.png</file>
+    <file>icons/light/addFolder_150.png</file>
+    <file>icons/light/addFolder_200.png</file>
+    <file alias="browse.png">icons/dark/browse_100.png</file>
+    <file alias="browse_150.png">icons/dark/browse_150.png</file>
+    <file alias="browse_200.png">icons/dark/browse_200.png</file>
+    <file>icons/dark/browse_100.png</file>
+    <file>icons/dark/browse_150.png</file>
+    <file>icons/dark/browse_200.png</file>
+    <file>icons/light/browse_100.png</file>
+    <file>icons/light/browse_150.png</file>
+    <file>icons/light/browse_200.png</file>
+    <file alias="gripper.png">icons/dark/gripper_100.png</file>
+    <file alias="gripper_150.png">icons/dark/gripper_150.png</file>
+    <file alias="gripper_200.png">icons/dark/gripper_200.png</file>
+    <file>icons/dark/gripper_100.png</file>
+    <file>icons/dark/gripper_150.png</file>
+    <file>icons/dark/gripper_200.png</file>
+    <file>icons/light/gripper_100.png</file>
+    <file>icons/light/gripper_150.png</file>
+    <file>icons/light/gripper_200.png</file>
+    <file alias="gripper_active.png">icons/dark/gripper_active_100.png</file>
+    <file alias="gripper_active_150.png">icons/dark/gripper_active_150.png</file>
+    <file alias="gripper_active_200.png">icons/dark/gripper_active_200.png</file>
+    <file>icons/dark/gripper_active_100.png</file>
+    <file>icons/dark/gripper_active_150.png</file>
+    <file>icons/dark/gripper_active_200.png</file>
+    <file>icons/light/gripper_active_100.png</file>
+    <file>icons/light/gripper_active_150.png</file>
+    <file>icons/light/gripper_active_200.png</file>
+    <file alias="lock.png">icons/dark/lock_100.png</file>
+    <file alias="lock_150.png">icons/dark/lock_150.png</file>
+    <file alias="lock_200.png">icons/dark/lock_200.png</file>
+    <file>icons/dark/lock_100.png</file>
+    <file>icons/dark/lock_150.png</file>
+    <file>icons/dark/lock_200.png</file>
+    <file>icons/light/lock_100.png</file>
+    <file>icons/light/lock_150.png</file>
+    <file>icons/light/lock_200.png</file>
+    <file alias="moveDown.png">icons/dark/moveDown_100.png</file>
+    <file alias="moveDown_150.png">icons/dark/moveDown_150.png</file>
+    <file alias="moveDown_200.png">icons/dark/moveDown_200.png</file>
+    <file>icons/dark/moveDown_100.png</file>
+    <file>icons/dark/moveDown_150.png</file>
+    <file>icons/dark/moveDown_200.png</file>
+    <file>icons/light/moveDown_100.png</file>
+    <file>icons/light/moveDown_150.png</file>
+    <file>icons/light/moveDown_200.png</file>
+    <file alias="moveUp.png">icons/dark/moveUp_100.png</file>
+    <file alias="moveUp_150.png">icons/dark/moveUp_150.png</file>
+    <file alias="moveUp_200.png">icons/dark/moveUp_200.png</file>
+    <file>icons/dark/moveUp_100.png</file>
+    <file>icons/dark/moveUp_150.png</file>
+    <file>icons/dark/moveUp_200.png</file>
+    <file>icons/light/moveUp_100.png</file>
+    <file>icons/light/moveUp_150.png</file>
+    <file>icons/light/moveUp_200.png</file>
+    <file alias="unresolved.png">icons/dark/unresolved_100.png</file>
+    <file alias="unresolved_150.png">icons/dark/unresolved_150.png</file>
+    <file alias="unresolved_200.png">icons/dark/unresolved_200.png</file>
+    <file>icons/dark/unresolved_100.png</file>
+    <file>icons/dark/unresolved_150.png</file>
+    <file>icons/dark/unresolved_200.png</file>
+    <file>icons/light/unresolved_100.png</file>
+    <file>icons/light/unresolved_150.png</file>
+    <file>icons/light/unresolved_200.png</file>
+    <file alias="resolved.png">icons/dark/resolved_100.png</file>
+    <file alias="resolved_150.png">icons/dark/resolved_150.png</file>
+    <file alias="resolved_200.png">icons/dark/resolved_200.png</file>
+    <file>icons/dark/resolved_100.png</file>
+    <file>icons/dark/resolved_150.png</file>
+    <file>icons/dark/resolved_200.png</file>
+    <file>icons/light/resolved_100.png</file>
+    <file>icons/light/resolved_150.png</file>
+    <file>icons/light/resolved_200.png</file>
+    <file alias="unresolvedPreview.png">icons/dark/unresolved_preview_100.png</file>
+    <file alias="unresolvedPreview_150.png">icons/dark/unresolved_preview_150.png</file>
+    <file alias="unresolvedPreview_200.png">icons/dark/unresolved_preview_200.png</file>
+    <file>icons/dark/unresolved_preview_100.png</file>
+    <file>icons/dark/unresolved_preview_150.png</file>
+    <file>icons/dark/unresolved_preview_200.png</file>
+    <file>icons/light/unresolved_preview_100.png</file>
+    <file>icons/light/unresolved_preview_150.png</file>
+    <file>icons/light/unresolved_preview_200.png</file>
+    <file alias="resolvedPreview.png">icons/dark/resolved_preview_100.png</file>
+    <file alias="resolvedPreview_150.png">icons/dark/resolved_preview_150.png</file>
+    <file alias="resolvedPreview_200.png">icons/dark/resolved_preview_200.png</file>
+    <file>icons/dark/resolved_preview_100.png</file>
+    <file>icons/dark/resolved_preview_150.png</file>
+    <file>icons/dark/resolved_preview_200.png</file>
+    <file>icons/light/resolved_preview_100.png</file>
+    <file>icons/light/resolved_preview_150.png</file>
+    <file>icons/light/resolved_preview_200.png</file>
+    <file alias="toggle_off.png">icons/dark/toggle_off_100.png</file>
+    <file alias="toggle_off_150.png">icons/dark/toggle_off_150.png</file>
+    <file alias="toggle_off_200.png">icons/dark/toggle_off_200.png</file>
+    <file>icons/dark/toggle_off_100.png</file>
+    <file>icons/dark/toggle_off_150.png</file>
+    <file>icons/dark/toggle_off_200.png</file>
+    <file>icons/light/toggle_off_100.png</file>
+    <file>icons/light/toggle_off_150.png</file>
+    <file>icons/light/toggle_off_200.png</file>
+    <file alias="toggle_on.png">icons/dark/toggle_on_100.png</file>
+    <file alias="toggle_on_150.png">icons/dark/toggle_on_150.png</file>
+    <file alias="toggle_on_200.png">icons/dark/toggle_on_200.png</file>
+    <file>icons/light/toggle_on_100.png</file>
+    <file>icons/light/toggle_on_150.png</file>
+    <file>icons/light/toggle_on_200.png</file>
+    <file>icons/dark/toggle_on_100.png</file>
+    <file>icons/dark/toggle_on_150.png</file>
+    <file>icons/dark/toggle_on_200.png</file>
+    <file alias="trash.png">icons/dark/trash_100.png</file>
+    <file alias="trash_150.png">icons/dark/trash_150.png</file>
+    <file alias="trash_200.png">icons/dark/trash_200.png</file>
+    <file>icons/dark/trash_100.png</file>
+    <file>icons/dark/trash_150.png</file>
+    <file>icons/dark/trash_200.png</file>
+    <file>icons/light/trash_100.png</file>
+    <file>icons/light/trash_150.png</file>
+    <file>icons/light/trash_200.png</file>
+    <file alias="refresh.png">icons/dark/refresh_100.png</file>
+    <file alias="refresh_150.png">icons/dark/refresh_150.png</file>
+    <file alias="refresh_200.png">icons/dark/refresh_200.png</file>
+    <file>icons/dark/refresh_100.png</file>
+    <file>icons/dark/refresh_150.png</file>
+    <file>icons/dark/refresh_200.png</file>
+    <file>icons/light/refresh_100.png</file>
+    <file>icons/light/refresh_150.png</file>
+    <file>icons/light/refresh_200.png</file>
+    <file alias="refresh_hover.png">icons/dark/refresh_hover_100.png</file>
+    <file alias="refresh_hover_150.png">icons/dark/refresh_hover_150.png</file>
+    <file alias="refresh_hover_200.png">icons/dark/refresh_hover_200.png</file>
+    <file>icons/dark/refresh_hover_100.png</file>
+    <file>icons/dark/refresh_hover_150.png</file>
+    <file>icons/dark/refresh_hover_200.png</file>
+    <file>icons/light/refresh_hover_100.png</file>
+    <file>icons/light/refresh_hover_150.png</file>
+    <file>icons/light/refresh_hover_200.png</file>
+    <file alias="clearText.png">icons/dark/clearText_100.png</file>
+    <file alias="clearText_150.png">icons/dark/clearText_150.png</file>
+    <file alias="clearText_200.png">icons/dark/clearText_200.png</file>
+    <file>icons/dark/clearText_100.png</file>
+    <file>icons/dark/clearText_150.png</file>
+    <file>icons/dark/clearText_200.png</file>
+    <file>icons/light/clearText_100.png</file>
+    <file>icons/light/clearText_150.png</file>
+    <file>icons/light/clearText_200.png</file>
+  </qresource>
+</RCC>

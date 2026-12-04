@@ -1,0 +1,7 @@
+#usda 1.0
+(
+    customLayerData = {
+        string[] adsk_ar_search_paths = ["d:/test_dataset2", "c:/test_dataset2"]
+        string[] adsk_ar_token_mapping_pairs = ["dataset2", "replacement2"]
+    }
+)

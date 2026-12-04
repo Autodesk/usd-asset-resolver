@@ -1,0 +1,12 @@
+{
+   "Plugins": [
+      {
+         "Info": {
+            "AdskUsdAssetResolverContextData": {}
+         },
+         "Name": "TestDataSet",
+         "Type": "resource",
+         "ResourcePath": "resources"
+      }
+   ]
+}

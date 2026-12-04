@@ -1,0 +1,11 @@
+{
+   "Plugins": [
+      {
+        "Info": {
+          "AdskUsdAssetResolverContextData": {}
+        },
+         "Name": "MyPythonResolverDataSet",
+         "Type": "python"
+      }
+   ]
+}

@@ -1,0 +1,19 @@
+{
+   "Plugins": [
+      {
+         "Info": {
+            "Types": {
+                "MyURIResolver": {
+                  "bases": [ "Adsk::UsdAssetResolver::Resolver" ],
+                  "implementsContexts": true,
+                  "uriSchemes": ["myfolder", "mf"]
+                }
+            }
+         },
+         "Name": "MyURIResolver",
+         "Type": "library",
+         "LibraryPath": "@PLUG_INFO_LIBRARY_PATH@",
+         "Root": "."
+      }
+   ]
+}

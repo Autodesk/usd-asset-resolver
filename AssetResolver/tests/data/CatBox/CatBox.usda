@@ -1,0 +1,452 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "USD for Autodesk 3ds Max: v0.5.8.17"
+    }
+    defaultPrim = "root"
+    metersPerUnit = 0.0254
+    upAxis = "Z"
+	expressionVariables = {
+        string CAT_VARIABLE = "Cat"
+    }
+)
+
+def Xform "root"
+{
+    def Mesh "Box001"
+    {
+        float3[] extent = [(-20.21056, -20.21056, 0), (20.21056, 20.21056, 40.42112)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 2, 3, 1, 4, 5, 7, 6, 0, 1, 5, 4, 1, 3, 7, 5, 3, 2, 6, 7, 2, 0, 4, 6]
+        point3f[] points = [(-20.21056, -20.21056, 0), (20.21056, -20.21056, 0), (-20.21056, 20.21056, 0), (20.21056, 20.21056, 0), (-20.21056, -20.21056, 40.42112), (20.21056, -20.21056, 40.42112), (-20.21056, 20.21056, 40.42112), (20.21056, 20.21056, 40.42112)]
+        color3f[] primvars:displayColor = [(0.105882354, 0.69411767, 0.34509805)]
+        float3[] primvars:normals = [(0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0)] (
+            interpolation = "faceVarying"
+        )
+        texCoord2f[] primvars:st = [(1, 0), (1, 1), (0, 1), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+            interpolation = "faceVarying"
+        )
+        uniform token subdivisionScheme = "none"
+        uniform token subsetFamily:materialBind:familyType = "partition"
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.0126319, 0.0438905, 0, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def GeomSubset "_1_USDPS_Cat" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 1
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [1]
+            rel material:binding = </root/mtl/USDPS_Cat>
+        }
+
+        def GeomSubset "_2_USDPS_Chat" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 2
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [0]
+            rel material:binding = </root/mtl/USDPS_Chat>
+        }
+
+        def GeomSubset "_3_USD_Gatto" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 3
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [5]
+            rel material:binding = </root/mtl/USD_Gatto>
+        }
+
+        def GeomSubset "_4_USDPS_Neko" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 4
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [3]
+            rel material:binding = </root/mtl/USDPS_Neko>
+        }
+
+        def GeomSubset "_5_USDPS_Katze" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 5
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [2]
+            rel material:binding = </root/mtl/USDPS_Katze>
+        }
+
+        def GeomSubset "_6_The_Void_Cat" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+            customData = {
+                dictionary "3dsmax" = {
+                    int matId = 6
+                }
+            }
+        )
+        {
+            uniform token elementType = "face"
+            uniform token familyName = "materialBind"
+            int[] indices = [4]
+            rel material:binding = </root/mtl/The_Void_Cat>
+        }
+    }
+
+    def "mtl"
+    {
+        def Material "The_Void_Cat"
+        {
+            token outputs:surface.connect = </root/mtl/The_Void_Cat/The_Void_Cat.outputs:surface>
+
+            def Shader "The_Void_Cat"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/The_Void_Cat/Infinite_Cold_Empty_Black_Hole_Cat.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Infinite_Cold_Empty_Black_Hole_Cat" (
+                prepend references = </root/mtl/Infinite_Cold_Empty_Black_Hole_Cat>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Infinite_Cold_Empty_Black_Hole_Cat"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Infinite_Cold_Empty_Black_Hole_Cat/Infinite_Cold_Empty_Black_Hole_Cat.outputs:rgb>
+
+            def Shader "Infinite_Cold_Empty_Black_Hole_Cat"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @images/Opacity.png@
+                float2 inputs:st.connect = </root/mtl/Infinite_Cold_Empty_Black_Hole_Cat/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Infinite_Cold_Empty_Black_Hole_Cat.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+
+        def Material "USDPS_Cat"
+        {
+            token outputs:surface.connect = </root/mtl/USDPS_Cat/USDPS_Cat.outputs:surface>
+
+            def Shader "USDPS_Cat"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/USDPS_Cat/Cat.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Cat" (
+                prepend references = </root/mtl/Cat>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Cat"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Cat/Cat.outputs:rgb>
+
+            def Shader "Cat"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @Cat.jpg@
+                float2 inputs:st.connect = </root/mtl/Cat/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Cat.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+
+        def Material "USDPS_Chat"
+        {
+            token outputs:surface.connect = </root/mtl/USDPS_Chat/USDPS_Chat.outputs:surface>
+
+            def Shader "USDPS_Chat"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/USDPS_Chat/Chat.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Chat" (
+                prepend references = </root/mtl/Chat>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Chat"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Chat/Chat.outputs:rgb>
+
+            def Shader "Chat"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @`"${CAT_VARIABLE}<version>.jpg"`@
+                float2 inputs:st.connect = </root/mtl/Chat/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Chat.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+
+        def Material "USDPS_Katze"
+        {
+            token outputs:surface.connect = </root/mtl/USDPS_Katze/USDPS_Katze.outputs:surface>
+
+            def Shader "USDPS_Katze"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/USDPS_Katze/Katze.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Katze" (
+                prepend references = </root/mtl/Katze>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Katze"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Katze/Katze.outputs:rgb>
+
+            def Shader "Katze"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @images/Coolcat.jpg@
+                float2 inputs:st.connect = </root/mtl/Katze/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Katze.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+
+        def Material "USDPS_Neko"
+        {
+            token outputs:surface.connect = </root/mtl/USDPS_Neko/USDPS_Neko.outputs:surface>
+
+            def Shader "USDPS_Neko"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/USDPS_Neko/Neko.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Neko" (
+                prepend references = </root/mtl/Neko>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Neko"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Neko/Neko.outputs:rgb>
+
+            def Shader "Neko"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @images/Cat4.jpg@
+                float2 inputs:st.connect = </root/mtl/Neko/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Neko.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+
+        def Material "USD_Gatto"
+        {
+            token outputs:surface.connect = </root/mtl/USD_Gatto/USD_Gatto.outputs:surface>
+
+            def Shader "USD_Gatto"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                color3f inputs:diffuseColor.connect = </root/mtl/USD_Gatto/Gatto.outputs:rgb>
+                float inputs:displacement = 0
+                color3f inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                normal3f inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                color3f inputs:specularColor = (0, 0, 0)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:surface
+            }
+
+            def NodeGraph "Gatto" (
+                prepend references = </root/mtl/Gatto>
+            )
+            {
+            }
+        }
+
+        def NodeGraph "Gatto"
+        {
+            token inputs:frame:st = "st"
+            float3 outputs:rgb.connect = </root/mtl/Gatto/Gatto.outputs:rgb>
+
+            def Shader "Gatto"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @images/Cat3.jpg@
+                float2 inputs:st.connect = </root/mtl/Gatto/PrimvarReader_st.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+
+            def Shader "PrimvarReader_st"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname.connect = </root/mtl/Gatto.inputs:frame:st>
+                float2 outputs:result
+            }
+        }
+    }
+}
+

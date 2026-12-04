@@ -1,0 +1,75 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+# Open-source consumers locate OpenUSD and Python themselves (see doc/build.md).
+# Do not call find_dependency(pxr) here: pxrConfig.cmake resolves TBB and other
+# dependencies and must run with the consumer's PXR_USD_LOCATION / CMAKE_PREFIX_PATH.
+
+if(NOT TARGET usd)
+    set(AdskUsdAssetResolver_FOUND FALSE)
+    set(AdskUsdAssetResolver_NOT_FOUND_MESSAGE "\
+OpenUSD CMake targets are not available (expected target: usd). \
+Before find_package(AdskUsdAssetResolver), add your OpenUSD install to the prefix path \
+and call find_package(pxr), for example:
+  list(APPEND CMAKE_PREFIX_PATH \"\${PXR_USD_LOCATION}\")
+  find_package(pxr CONFIG REQUIRED PATHS \"\${PXR_USD_LOCATION}\")")
+    return()
+endif()
+
+if(NOT TARGET Python3::Python)
+    set(AdskUsdAssetResolver_FOUND FALSE)
+    set(AdskUsdAssetResolver_NOT_FOUND_MESSAGE "\
+Python3::Python is not available. \
+Before find_package(AdskUsdAssetResolver), call \
+find_package(Python3 REQUIRED COMPONENTS Interpreter Development) \
+using the same Python major/minor version as your OpenUSD build.")
+    return()
+endif()
+
+set(_AdskUsdAssetResolver_supported_components Resolver Extensions)
+
+function(_AdskUsdAssetResolver_define_aliases)
+    if(TARGET AdskUsdAssetResolver::AdskUsdAssetResolver AND NOT TARGET AdskUsdAssetResolver::Resolver)
+        add_library(AdskUsdAssetResolver::Resolver ALIAS AdskUsdAssetResolver::AdskUsdAssetResolver)
+    endif()
+    if(TARGET AdskUsdAssetResolver::AdskUsdAssetResolverExtensions AND NOT TARGET AdskUsdAssetResolver::Extensions)
+        add_library(AdskUsdAssetResolver::Extensions ALIAS AdskUsdAssetResolver::AdskUsdAssetResolverExtensions)
+    endif()
+endfunction()
+
+if(AdskUsdAssetResolver_FIND_COMPONENTS)
+    foreach(_comp ${AdskUsdAssetResolver_FIND_COMPONENTS})
+        if(NOT _comp IN_LIST _AdskUsdAssetResolver_supported_components)
+            set(AdskUsdAssetResolver_FOUND FALSE)
+            set(AdskUsdAssetResolver_NOT_FOUND_MESSAGE "Unsupported component: ${_comp}")
+            continue()
+        endif()
+
+        if(_comp STREQUAL "Resolver")
+            include("${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverResolverTargets.cmake")
+            _AdskUsdAssetResolver_define_aliases()
+            set(AdskUsdAssetResolver_Resolver_FOUND TRUE)
+        elseif(_comp STREQUAL "Extensions")
+            if(NOT TARGET AdskUsdAssetResolver::AdskUsdAssetResolver)
+                include("${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverResolverTargets.cmake")
+            endif()
+            # Consumer must make Qt 6 discoverable (CMAKE_PREFIX_PATH / Qt6_DIR).
+            find_dependency(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
+            include("${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverExtensionsTargets.cmake")
+            _AdskUsdAssetResolver_define_aliases()
+            set(AdskUsdAssetResolver_Extensions_FOUND TRUE)
+        endif()
+    endforeach()
+else()
+    include("${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverResolverTargets.cmake")
+    if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverExtensionsTargets.cmake")
+        find_dependency(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
+        include("${CMAKE_CURRENT_LIST_DIR}/AdskUsdAssetResolverExtensionsTargets.cmake")
+        set(AdskUsdAssetResolver_Extensions_FOUND TRUE)
+    endif()
+    _AdskUsdAssetResolver_define_aliases()
+    set(AdskUsdAssetResolver_Resolver_FOUND TRUE)
+endif()
+
+check_required_components(AdskUsdAssetResolver)

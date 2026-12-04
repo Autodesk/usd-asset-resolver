@@ -1,0 +1,36 @@
+//
+// Copyright 2026 Autodesk
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+
+#include "SandboxApps.h"
+
+#include <AdskUsdAssetResolverExtensions/Settings/Settings.h>
+#include <AdskUsdAssetResolverExtensions/Settings/SettingsWidget.h>
+
+#include <QApplication>
+#include <QMainWindow>
+
+QMainWindow* CreateSettingsSandboxWindow()
+{
+    auto* window = new QMainWindow();
+    window->setWindowTitle("Asset Resolver Settings - Sandbox");
+    window->resize(900, 500);
+
+    auto* widget = new Adsk::UsdAssetResolver::Extensions::SettingsWidget(
+        Adsk::UsdAssetResolver::Extensions::Settings::GetInstance(), window);
+    window->setCentralWidget(widget);
+
+    return window;
+}

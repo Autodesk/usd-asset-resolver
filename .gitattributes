@@ -1,0 +1,2 @@
+# We force text autodetection and force lf.
+* text=auto eol=lf

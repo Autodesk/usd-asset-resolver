@@ -1,0 +1,13 @@
+{
+   "Plugins": [
+      {
+         "Info": {
+            "AdskUsdAssetResolverContextData": { }
+         },
+         "Name": "MyResolverDataSet",
+         "Type": "library",
+         "LibraryPath": "@PLUG_INFO_LIBRARY_PATH@",
+         "Root": "."
+      }
+   ]
+}
